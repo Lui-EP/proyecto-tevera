@@ -1,0 +1,19 @@
+veloCiDaD 100
+
+REPITE 2 {
+    ACORDE DO MI SOL 1.0
+    PAUSA 0.2
+    ACORDE FA LA DO 1.0
+    PAUSA 0.2
+}
+
+TIEMPO 250
+
+REPITE 2 {
+    DO 0.3
+    RE 0.3
+    MI 0.3
+    SOL 0.6
+}
+
+ACORDE DO MI SOL 1.5
